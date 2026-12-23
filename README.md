@@ -2,7 +2,7 @@
 
 [Länk för att testa i en webbläsare.](https://kuraskymning.github.io/Lexicon-Frontend-3/%C3%B6vning3.html)
 
-## Skärmbild
+## Skärmbilder
 
 ![skärmbild 1](bild-1.png)
 
